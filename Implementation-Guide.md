@@ -2,6 +2,10 @@
 
 A complete, beginner-friendly build guide with architecture diagrams, step-by-step VS Code walkthroughs, Git & GitHub versioning, and multiple deployment options.
 
+## Overview
+
+The AI‑assisted user story management tool converts raw input into INVEST‑quality stories, integrates directly with Azure DevOps for push/update, and provides real‑time AI chat to refine titles, descriptions, acceptance criteria, and test data—all within UI‑enforceable actions. The system must maintain version history with diff views, support multiple input modes (free text, file uploads, templates), and honor a static project context (persisted project settings, domain notes, user personas, style/tone, and integration keys) that is automatically injected into prompts. It also needs GitHub integration to scan the connected repo for developer notes—surfacing relevant code snippets, API schemas, and file links—and to reference branches/PRs when helpful. The app should be scalable to support 500 concurrent users, provide sub‑second field updates, log AI interactions for audit, and run securely across major browsers.
+
 -----
 
 ### Pre-Requisites Before Continuing Development
